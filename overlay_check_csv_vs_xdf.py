@@ -7,7 +7,7 @@ import pyxdf
 # EDIT THESE PATHS
 # =========================
 CSV_PATH = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\alignedData\aligned_dropout_merged.csv"
-XDF_PATH = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\example.xdf"
+XDF_PATH = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\pilot_test_2.xdf"
 
 # If you know the exact XDF stream name, set it (e.g., "Biopac ECG-RSP" or "Biopac Data").
 # If None, the script will auto-pick a likely physio stream.

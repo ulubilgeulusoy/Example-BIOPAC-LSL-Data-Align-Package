@@ -27,8 +27,8 @@ import pyxdf
 # =========================
 # EDIT THESE PATHS
 # =========================
-ACQ_PATH = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\example.acq"
-XDF_PATH = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\example.xdf"
+ACQ_PATH = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\pilot_test_2.acq"
+XDF_PATH = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\pilot_test_2.xdf"
 OUT_CSV  = r"C:\Users\ulubi\Desktop\Software Applications\Example BIOPAC LSL Data Align Package\alignedData\aligned_dropout_merged.csv"
 
 # =========================

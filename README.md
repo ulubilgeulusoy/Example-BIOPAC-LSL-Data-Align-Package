@@ -74,3 +74,7 @@ python overlay_check_csv_vs_xdf.py
 ## License
 
 This project is licensed under the MIT License. See `LICENSE`.
+
+## AI Assistance Disclosure
+
+This repository was developed with assistance from OpenAI Codex. Codex was used to generate and refine portions of the codebase, documentation, and repository structure.
